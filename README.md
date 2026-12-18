@@ -8,7 +8,7 @@ A royal, cinematic cricket promotional landing page built with semantic HTML5, C
 - **Symmetrical Corner Banners**: Hanging saffron-gold royal banners with diamond emblems and pointed ribbon tails on both upper corners.
 - **Central Royal Emblem**: Diamond-shaped crest featuring a golden crown, Maharashtra-inspired motif, `KING` lettering, and an ornamental blue seal.
 - **Royal Typography**: Large metallic-gold `KING` serif display heading paired with a crimson-and-gold `महाराष्ट्र` ribbon.
-- **Primary CTA & Footer Badge**: Glowing saffron-gold `JOIN TELEGRAM` pill button and a bottom-center `GROWBOOSTAI` pill badge, both opening `YOUR_TELEGRAM_LINK` in a new tab.
+- **Primary CTA & Footer Badge**: Glowing saffron-gold `JOIN TELEGRAM` pill button and a bottom-center `@growboostai` pill badge, both opening `https://t.me/+b1LWeakJ91xkMDJl` in a new tab.
 - **Accessible & Reduced-Motion Aware**: Respects `prefers-reduced-motion` and scales cleanly across desktop and mobile viewports without horizontal scrolling.
 
 ## Files
@@ -21,7 +21,8 @@ A royal, cinematic cricket promotional landing page built with semantic HTML5, C
 
 ## Configuration
 
-Update the Telegram URL by replacing `YOUR_TELEGRAM_LINK` in `index.html` on both the `.telegram-cta` and `.growboost-badge` anchor elements.
+- **Telegram Username**: `@growboostai`
+- **Telegram Invite Link**: `https://t.me/+b1LWeakJ91xkMDJl` (configured on both `.telegram-cta` and `.growboost-badge` in `index.html`)
 
 ## Deployment
 
